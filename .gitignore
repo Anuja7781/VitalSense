@@ -1,0 +1,58 @@
+# Git ignore file for VitalSense
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Streamlit
+.streamlit/
+.streamlit_cache/
+*.streamlit.run
+
+# Database & Data
+data/
+*.db
+*.sqlite
+*.csv
+*.log
+
+# Reports & Exports
+reports/
+*.pdf
+*.xlsx
+
+# Models (large files)
+models/
+*.h5
+*.pt
+*.pth
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+temp/
+tmp/
+*.tmp
